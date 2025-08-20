@@ -1,0 +1,13 @@
+.authContainer {
+    /* background-image: url("https://media.gettyimages.com/id/1328782449/vector/crypto-market-increasing-background-illustration.jpg?s=612x612&w=0&k=20&c=A37KWBpE4trKaJTbZjl95iuR0DZ6wB3lnRYW4LAlRVM="); */
+    background-image: url("https://t3.ftcdn.net/jpg/05/71/77/92/240_F_571779214_IYIVLGANnpo4wLpdKUMnE6lYghjRMQeF.jpg");
+    height: 92vh;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bgBlure{
+    backdrop-filter: blur(8px);
+}
